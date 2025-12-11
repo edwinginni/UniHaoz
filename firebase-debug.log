@@ -1494,3 +1494,95 @@
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [debug] [2025-12-11T12:00:18.596Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
 [debug] [2025-12-11T12:00:18.597Z] > authorizing via signed-in user (edwinatianyiginni@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-11T12:26:31.824Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-11T12:26:31.825Z] > authorizing via signed-in user (edwinatianyiginni@gmail.com)
+[debug] [2025-12-11T12:26:31.836Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.837Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.839Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.839Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.840Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.840Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.853Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.854Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.855Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.855Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.855Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-11T12:26:31.856Z] > authorizing via signed-in user (edwinatianyiginni@gmail.com)
+[debug] [2025-12-11T12:26:31.858Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.858Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.859Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.859Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.860Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.860Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.865Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.865Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.865Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.866Z] Checked if tokens are valid: true, expires at: 1765457998806
+[debug] [2025-12-11T12:26:31.868Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firestore.googleapis.com [none]
+[debug] [2025-12-11T12:26:31.868Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firestore.googleapis.com x-goog-quota-user=projects/unihaoz
+[debug] [2025-12-11T12:26:31.871Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-11T12:26:31.872Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/unihaoz
+[debug] [2025-12-11T12:26:31.875Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-11T12:26:31.875Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/unihaoz
+[debug] [2025-12-11T12:26:31.877Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-11T12:26:31.877Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/unihaoz
+[debug] [2025-12-11T12:26:31.879Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseio.com [none]
+[debug] [2025-12-11T12:26:31.879Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseio.com x-goog-quota-user=projects/unihaoz
+[debug] [2025-12-11T12:26:31.881Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firestore.googleapis.com [none]
+[debug] [2025-12-11T12:26:31.881Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firestore.googleapis.com x-goog-quota-user=projects/unihaoz
+[debug] [2025-12-11T12:26:31.883Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-11T12:26:31.883Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/unihaoz
+[debug] [2025-12-11T12:26:31.884Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-11T12:26:31.884Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/unihaoz
+[debug] [2025-12-11T12:26:31.886Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-11T12:26:31.886Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/unihaoz
+[debug] [2025-12-11T12:26:31.888Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseio.com [none]
+[debug] [2025-12-11T12:26:31.888Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseio.com x-goog-quota-user=projects/unihaoz
+[debug] [2025-12-11T12:26:32.577Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseio.com 403
+[debug] [2025-12-11T12:26:32.577Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseio.com [omitted]
+[debug] [2025-12-11T12:26:32.595Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseio.com 403
+[debug] [2025-12-11T12:26:32.595Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseio.com [omitted]
+[debug] [2025-12-11T12:26:32.663Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-12-11T12:26:32.664Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-11T12:26:32.676Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-12-11T12:26:32.676Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-11T12:26:32.700Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/cloudfunctions.googleapis.com 200
+[debug] [2025-12-11T12:26:32.701Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-11T12:26:32.701Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-12-11T12:26:32.702Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-11T12:26:32.711Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firestore.googleapis.com 200
+[debug] [2025-12-11T12:26:32.712Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firestore.googleapis.com [omitted]
+[debug] [2025-12-11T12:26:32.718Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firestore.googleapis.com 200
+[debug] [2025-12-11T12:26:32.718Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firestore.googleapis.com [omitted]
+[debug] [2025-12-11T12:26:32.721Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/cloudfunctions.googleapis.com 200
+[debug] [2025-12-11T12:26:32.722Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/cloudfunctions.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-11T12:26:32.742Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-12-11T12:26:32.742Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/unihaoz/services/firebasedataconnect.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-11T12:26:32.755Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-11T12:26:32.755Z] > authorizing via signed-in user (edwinatianyiginni@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-11T12:26:32.759Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-11T12:26:32.759Z] > authorizing via signed-in user (edwinatianyiginni@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-11T12:26:32.808Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-11T12:26:32.808Z] > authorizing via signed-in user (edwinatianyiginni@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-11T12:26:32.812Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-11T12:26:32.812Z] > authorizing via signed-in user (edwinatianyiginni@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-11T12:26:32.873Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-11T12:26:32.874Z] > authorizing via signed-in user (edwinatianyiginni@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-11T12:26:32.876Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-11T12:26:32.876Z] > authorizing via signed-in user (edwinatianyiginni@gmail.com)
